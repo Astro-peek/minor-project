@@ -1,0 +1,53 @@
+:root {
+  /* Surface & Paper Palette */
+  --paper: #f6f3ec;
+  --paper-warm: #efe9dc;
+  --surface: #ffffff;
+  --surface-subtle: #faf8f4;
+  --surface-ink: #131b2e;
+
+  /* Ink & Typography Colors */
+  --ink: #131b2e;
+  --ink-secondary: #434d63;
+  --ink-muted: #6e778b;
+  --ink-faint: #98a0b0;
+
+  /* Hairlines & Borders */
+  --rule: #ddd5c5;
+  --rule-strong: #c4b9a4;
+  --rule-ink: rgba(19, 27, 46, 0.14);
+
+  /* Civic Accents */
+  --saffron: #c85a17;
+  --saffron-hover: #ad4b10;
+  --saffron-soft: #fdf1e8;
+  --saffron-border: #f2cab0;
+
+  --verdigris: #146c43;
+  --verdigris-soft: #eaf6ef;
+  --verdigris-border: #b7dfc7;
+
+  --cobalt: #1d4ed8;
+  --cobalt-soft: #eff5ff;
+  --cobalt-border: #c5d9fd;
+
+  --crimson: #b42318;
+  --crimson-soft: #fef2f2;
+  --crimson-border: #f5c2be;
+
+  --amber: #b45309;
+  --amber-soft: #fef7e6;
+  --amber-border: #f3d494;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sheet: 0 1px 2px rgba(19, 27, 46, 0.04), 0 10px 26px -14px rgba(19, 27, 46, 0.1);
+  --shadow-lift: 0 4px 12px rgba(19, 27, 46, 0.08), 0 18px 36px -16px rgba(19, 27, 46, 0.14);
+}
